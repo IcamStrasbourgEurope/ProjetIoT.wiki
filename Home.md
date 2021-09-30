@@ -2,12 +2,12 @@ Welcome to the ProjetIoT wiki!
 
 The reference architecture of the ECAM Strasbourg-Europe IoT Platform is (version of 2018-2019):
 
-* Projet IoT 2018-2019
+* Projet IoT version 2018-19
 * Data Layer
 * Data Analysis
 * Dashboard
 
-Core technologies of the ECAM Strasbourg-Europe IoT Platform are(version of 2017-2018):
+Core technologies of the ECAM Strasbourg-Europe IoT Platform are :
 
 * Sensors and distributed processing
 * Communication with OPCUA
