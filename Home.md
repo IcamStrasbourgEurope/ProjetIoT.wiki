@@ -1,26 +1,11 @@
 Welcome to the ProjetIoT wiki!
 
-The reference architecture of the ECAM Strasbourg-Europe IoT Platform is (version of 2018-2019):
+The reference architecture of the ECAM Strasbourg-Europe IoT Platform is :
 
-* Data Layer
-* Data Analysis
-* Dashboard
+* Layer 1: Publishers (Connected sensor) 
 
-Core technologies of the ECAM Strasbourg-Europe IoT Platform are :
+* Layer 2: Broker (Master)
 
-* Sensors and distributed processing
-* Communication with OPCUA
-* Lightweight algorithms in Gateways
-* Machine learning for data analysis
-* Statistics for data analysis
+* Layer 3: Client/subscriber (Dashboard) 
 
-Useful tools:
-
-* Getting started with graphical interface
-* Getting started with database
-* How to install a Web Application
-* [Develop a web Dashboard with Node-Red]
-
-The Data visualisation framework:
-
-* Data visualisation Framework
+* Layer 4: BigData Analysis
