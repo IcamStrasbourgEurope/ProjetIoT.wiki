@@ -7,5 +7,5 @@ The reference architecture of the ECAM Strasbourg-Europe IoT Platform is :
 * Layer 2: Broker (Master)
 
 * Layer 3: Client/subscriber (Dashboard) 
-
+* * 
 * Layer 4: BigData Analysis
